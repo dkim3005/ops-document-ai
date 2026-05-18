@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+web/node_modules/
+web/.next/
+*.log
+*.egg-info/
+next-env.d.ts
+tsconfig.tsbuildinfo
